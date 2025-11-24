@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Restaurante El Wateque</title>
+    <style>
+        body {
+            margin: 0;
+font-family: Arial, sans-serif;
+
+
+/* Fondo global en toda la página */
+background-image: url('wateque.jfif'); /* Reemplaza con tu imagen */
+background-size: cover;
+background-position: center;
+background-repeat: no-repeat;
+background-attachment: fixed; /* Hace que el fondo no se mueva */
+}
+
+        header {
+            background: #00000000;
+            color: red;
+            padding: 60px;
+            text-align: center;
+        }
+        nav {
+            background: #00000000;
+            background: ;
+            padding: 10px;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+        }
+        nav a {
+            color: hsl(0, 0%, 100%);
+            text-decoration: none;
+            font-weight: bold;
+            cursor: pointer;
+        }
+        .portada {
+            text-align: center;
+            padding: 40px;
+        }
+        .portada img {
+            width: 100%;
+            max-width: 600px;
+            border-radius: 30px;
+            box-shadow: 0 0 10px rgba(221, 189, 189, 0.3);
+        }
+        section {
+            display: none;
+            padding: 30px;
+            max-width: 800px;
+            margin: auto;
+            background: bisque;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+            margin-top: 20px;
+        }
+        h2 {
+            color: #c62828;
+        }
+        .menu-item {
+            background: hwb(0 4% 33%);
+            padding: 10px;
+            margin: 8px 0;
+            border-radius: 8px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Welcome</h1>
+
+       <nav>
+    <a href="menu.html">Menu</a>
+    <a href="direccion.html">Dirección</a>
+    <a href="contacto.html">Contáctanos</a>
+    <a href="horario.html">Horario</a>
+    <a href="Pagina web prueba.html">Home</a>
+</nav>
+
+
+    </header>
+
+    <div class="portada" id="portada">
+        
+        <!-- Reemplaza esta imagen por la del restaurante -->
+        
+        
+    </div>
+
+    <section id="menu">
+        <h2>Menú del Restaurante</h2>
+        <div class="menu-item">🍔 Hamburguesa Especial</div>
+        <div class="menu-item">🍕 Pizza Artesanal</div>
+        <div class="menu-item">🥗 Ensalada Mediterránea</div>
+        <div class="menu-item">🍰 Postre del Día</div>
+    </section>
+
+    <section id="direccion">
+        <h2>Dirección del Restaurante</h2>
+        <p>2 Da av sur bis costado del parque concordia a la par del cnr
+        <p>
+<a href="https://maps.app.goo.gl/QhYe4Kjz4i8EtTvT9" target="_blank" style="color:#c62828; font-weight:bold;">
+📍 Ver en Google Maps</p>
+</a>
+    </section>
+
+<section id="contacto">
+<h2>Contáctanos</h2>
+<p>Número de teléfono: <strong>(+503) 7777-7777</strong></p>
+</section>
+
+    <section id="horario">
+        <h2>Horario de Atención</h2>
+        <p>Lunes a Viernes: 10:00 AM - 10:00 PM</p>
+        <p>Sábado y Domingo: 11:00 AM - 11:00 PM</p>
+    </section>
+
+    <script>
+        function mostrar(seccion) {
+            document.getElementById('portada').style.display = seccion === 'none' ? 'block' : 'none';
+
+            document.querySelectorAll('section').forEach(s => s.style.display = 'none');
+
+            if (seccion !== 'none') {
+                document.getElementById(seccion).style.display = 'block';
+            }
+        }
+    </script>
+</body>
+</html>
